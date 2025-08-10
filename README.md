@@ -1,6 +1,6 @@
-# Advance Database Systems — Semester 1 Assessment
+# Advance Database Systems — Semester 2 Assessment
 
-A Java-based application developed as part of the **Advanced Database Systems** module in Semester 1.  
+A Java-based application developed as part of the **Advanced Database Systems** module in Semester 2 / second year.  
 Implements database connectivity, queries, and basic CRUD operations.
 
 ---
